@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 class="title">CSS Position Playground</h1>
+
+    <div class="playground">
+
+        <div class="card card-a">
+            <h3>Element A - static</h3>
+            <p>Default Flow;<br>position: static;</p>
+        </div>
+
+        <div class="card card-b">
+            <h3>Element B - relative</h3>
+            <p>Shifted 20px Right<br>position: relative; left: 20px;</p>
+        </div>
+
+        <div class="card card-c">
+            <h3>Top-Right - absolute</h3>
+            <p>position: absolute;<br>top: 0; right: 0;</p>
+        </div>
+
+        <div class="card card-d">
+            <h3>Element D - fixed</h3>
+            <p>Bottom-Right Corner<br>position: fixed;<br>bottom: 100px;
+                right: 100px; <br>
+                z-index: 20;</p>
+        </div>
+        <div class="card card-d right">
+            <h3>Element D - fixed</h3>
+            <p>Bottom Corner<br>right: -30px;
+                bottom: 0px; <br>
+                z-index: 10;</p>
+        </div>
+        <div class="card card-e">
+            <h3>Element E - sticky</h3>
+            <p>Sticky Header/Sibbar<br>position: sticky; top: 0;</p>
+        </div>
+    </div>
+</body>
+
+</html>
